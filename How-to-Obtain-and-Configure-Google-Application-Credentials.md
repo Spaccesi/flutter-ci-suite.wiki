@@ -1,4 +1,3 @@
-# How to Obtain and Configure Google Application Credentials
 
 This guide walks you through generating a Google service account credentials file and securely adding it to your project.
 
