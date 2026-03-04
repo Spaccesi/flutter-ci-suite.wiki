@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Firebase App Distribution](https://firebase.google.com/docs/app-distribution).
+
 This guide walks you through generating a Google service account credentials file and securely adding it to your project.
 
 ---

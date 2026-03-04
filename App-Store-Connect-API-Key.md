@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Creating API Keys for App Store Connect API — Apple Developer](https://developer.apple.com/documentation/appstoreconnectapi/creating-api-keys-for-app-store-connect-api).
+
 This guide walks you through creating an App Store Connect API key for automated iOS and macOS app uploads, and storing the credentials as GitHub repository secrets.
 
 ---

@@ -104,16 +104,16 @@ Each platform builds in parallel on its required runner once the quality gate pa
 
 | Page | Description |
 |------|-------------|
-| [[How to Obtain Android Keystore and Signing Keys]] | Generate an Android upload keystore and store its credentials as repository secrets |
-| [[How to Obtain iOS Signing Certificates and Provisioning Profiles]] | Create an iOS distribution certificate and provisioning profile and store them as repository secrets |
-| [[How to Obtain macOS Signing Certificates and Provisioning Profiles]] | Create macOS distribution and installer certificates and store them as repository secrets |
+| [[Android Keystore and Signing Keys]] | Generate an Android upload keystore and store its credentials as repository secrets |
+| [[iOS Signing Certificates and Provisioning Profiles]] | Create an iOS distribution certificate and provisioning profile and store them as repository secrets |
+| [[macOS Signing Certificates and Provisioning Profiles]] | Create macOS distribution and installer certificates and store them as repository secrets |
 
 ### Publishing
 
 | Page | Description |
 |------|-------------|
-| [[How to Obtain Google Play Service Account]] | Create a Google Play service account for automated Android publishing |
-| [[How to Obtain App Store Connect API Key]] | Generate an App Store Connect API key for automated iOS and macOS publishing |
-| [[How to Obtain and Configure Google Application Credentials]] | Generate a Google service account key and store it as a repository secret for Firebase deployments |
-| [[How to Obtain Microsoft Store Credentials]] | Set up Microsoft Partner Center API access for automated Windows publishing |
-| [[How to Obtain Snap Store Token]] | Generate a Snapcraft credentials token for automated Linux publishing |
+| [[Google Play Service Account]] | Create a Google Play service account for automated Android publishing |
+| [[App Store Connect API Key]] | Generate an App Store Connect API key for automated iOS and macOS publishing |
+| [[Google Application Credentials]] | Generate a Google service account key and store it as a repository secret for Firebase deployments |
+| [[Microsoft Store Credentials]] | Set up Microsoft Partner Center API access for automated Windows publishing |
+| [[Snap Store Token]] | Generate a Snapcraft credentials token for automated Linux publishing |

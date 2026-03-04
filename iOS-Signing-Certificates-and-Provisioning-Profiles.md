@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Certificates — Apple Developer](https://developer.apple.com/support/certificates/) and [Create an App Store provisioning profile](https://developer.apple.com/help/account/provisioning-profiles/create-an-app-store-provisioning-profile/).
+
 This guide walks you through creating an iOS distribution certificate and provisioning profile, then storing them as GitHub repository secrets.
 
 ---

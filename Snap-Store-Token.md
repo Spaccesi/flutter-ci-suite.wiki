@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Publish a snap — Snapcraft documentation](https://documentation.ubuntu.com/snapcraft/stable/how-to/publishing/publish-a-snap/).
+
 This guide walks you through generating a Snapcraft Store credentials token for automated Linux app publishing, and storing it as a GitHub repository secret.
 
 ---

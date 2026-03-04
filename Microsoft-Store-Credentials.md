@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Create and manage submissions using Microsoft Store services — Microsoft Learn](https://learn.microsoft.com/en-us/windows/uwp/monetize/create-and-manage-submissions-using-windows-store-services).
+
 This guide walks you through setting up Microsoft Partner Center API access for automated Windows app publishing, and storing the credentials as GitHub repository secrets.
 
 ---

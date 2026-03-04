@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Getting Started — Google Play Developer API](https://developers.google.com/android-publisher/getting_started).
+
 This guide walks you through creating a Google Play service account for automated Android app publishing, and storing the credentials as a GitHub repository secret.
 
 ---

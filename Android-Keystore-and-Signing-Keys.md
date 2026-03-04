@@ -1,4 +1,6 @@
 
+> **Remember, documentation is king.** For the full official reference, see [Sign your app — Android Developers](https://developer.android.com/studio/publish/app-signing).
+
 This guide walks you through generating an Android upload keystore and securely storing the signing credentials as GitHub repository secrets.
 
 ---
